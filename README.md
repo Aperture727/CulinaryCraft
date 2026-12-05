@@ -1,5 +1,7 @@
 # CulinaryCraft — Mobile Recipe Management System
 
+<img width="1335" height="874" alt="CulinaryCraft" src="https://github.com/user-attachments/assets/4afa8718-6c12-41d9-9203-3363b065cef0" />
+
 ## Despre Proiect
 
 **CulinaryCraft** este o soluție software mobilă destinată pasionaților de gastronomie, proiectată pentru a simplifica descoperirea, organizarea și distribuirea rețetelor culinare. Aplicația conectează utilizatorii într-o comunitate culinară activă, integrând un flux complet de la căutarea rapidă a preparatelor până la propunerea și moderarea conținutului nou.
