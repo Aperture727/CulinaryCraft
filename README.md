@@ -47,8 +47,11 @@ Proiectul a fost elaborat în cadrul disciplinei *Planificarea și Proiectarea A
 
 Arhitectura funcțională a fost proiectată prin intermediul diagramelor UML:
 
-1. **Diagrama Use Case**: Stabilește granițele sistemului și interacțiunea actorilor (*Utilizator* și *Moderator*) cu cazurile de utilizare principale.
-2. **Diagrama Activity**: Modelează fluxul logic al procesului de adăugare a unei rețete, de la completarea formularului, validare, salvare în baza de date până la verificarea și publicarea de către Moderator.
+1. **Diagrama Use Case**: Stabilește granițele sistemului și interacțiunea actorilor (*Utilizator* și *Moderator*) cu cazurile de utilizare principale. <img width="930" height="769" alt="Screenshot_2026-12-05_12-07-37" src="https://github.com/user-attachments/assets/16384c46-9760-4a41-a374-09e365e1be9f" />
+<img width="882" height="494" alt="Screenshot_2026-12-05_12-08-06" src="https://github.com/user-attachments/assets/4d655973-260d-4681-98cf-485d9363ec9e" />
+
+2. **Diagrama Activity**: Modelează fluxul logic al procesului de adăugare a unei rețete, de la completarea formularului, validare, salvare în baza de date până la verificarea și publicarea de către Moderator. ![Uploading Screenshot_2026-12-05_12-07-37.png…]()
+
 
 ---
 
