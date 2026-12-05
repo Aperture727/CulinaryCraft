@@ -7,6 +7,7 @@
 **CulinaryCraft** este o soluție software mobilă destinată pasionaților de gastronomie, proiectată pentru a simplifica descoperirea, organizarea și distribuirea rețetelor culinare. Aplicația conectează utilizatorii într-o comunitate culinară activă, integrând un flux complet de la căutarea rapidă a preparatelor până la propunerea și moderarea conținutului nou.
 
 Proiectul a fost elaborat în cadrul disciplinei *Planificarea și Proiectarea Aplicațiilor Software* (Varianta 6), respectând standardele de analiză a cerințelor (SRS), modelare UML și proiectare UI/UX la fidelitate înaltă.
+**Link-ul către prototip în Figma:** https://www.figma.com/design/j6xPHaOwf9StsvpUQBTeTN/CulinaryCraft?node-id=0-1&t=oQWzsT4F57nu4Z88-1
 
 ---
 
